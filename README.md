@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently doing my b.tech in AIML <br>I'm looking to collaborate with more curious minds out there <br>I'm a Front hand devloper.<br>I'm a multitasker person.<br>I Have good command on HTML,CSS,PYTHON,SQL.<br>My Qualities are- Intellectual thinking , strong stage presence,leadership,team collaboration ,communication,problem solving.<br>Fun fact is I am a stage performer. 
+I'm currently doing my b.tech in Computer Science Ans Engineering  <br>I'm looking to collaborate with more curious minds out there <br>I'm a Front hand devloper.<br>I'm a multitasker person.<br>I Have good command on HTML,CSS,PYTHON,SQL.<br>My Qualities are- Intellectual thinking , strong stage presence,leadership,team collaboration ,communication,problem solving.<br>Fun fact is I am a stage performer. 
 
 
 ## 🌐 Socials:
